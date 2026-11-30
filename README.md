@@ -99,8 +99,9 @@ Signed records of Robinhood Chain activity and Aphrodel's own ledger. Each answe
 | `GET /v1/data/account` | API key | Calls left on the key |
 | `GET /v1/data/signer` | none | The data signer and the EIP-712 types |
 
-Datasets: `agents`, `agent-economy`, `stock-actions`, `stock-liquidity`, `pons-launches`, `chain-health`. A single
-call without a key costs $0.001 over x402.
+Datasets: `agents`, `agent-economy`, `stock-actions`, `stock-liquidity`, `pons-launches`, `chain-health`. A request
+without a key answers 402 with a pack (1,000 calls for 1 USDG); paying it answers the request and issues a key with
+the remaining calls.
 
 ### Data providers
 
